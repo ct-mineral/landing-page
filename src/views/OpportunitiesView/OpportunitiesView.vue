@@ -246,8 +246,7 @@ const vacancies: Vacancy[] = [
     <section class="vacancies-section" aria-labelledby="vacancies-heading">
       <div class="page-container">
         <div class="section-heading">
-          <span class="section-tag">Oportunidades abertas</span>
-          <h2 id="vacancies-heading">Vagas para fazer parte do CT Mineral</h2>
+          <h2 id="vacancies-heading">Oportunidades abertas</h2>
           <p>
             As condições abaixo são aplicáveis a todos os perfis profissionais deste processo
             seletivo.
