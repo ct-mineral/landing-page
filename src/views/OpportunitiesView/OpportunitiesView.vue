@@ -1,6 +1,17 @@
 <script setup lang="ts">
 import FormLinksButtonComponent from '@/components/FormLinksButtonComponent.vue'
 
+interface Vacancy {
+  id: number
+  title: string
+  image: string
+  requirements?: string
+  objective?: string
+  profile?: string
+  responsibilities?: string[]
+  formLink?: string
+}
+
 const profiles = [
   {
     number: '01',
@@ -22,6 +33,161 @@ const profiles = [
     description:
       'Conecte conhecimento, experiência e demandas do setor produtivo ao ecossistema de inovação do Polo do IFRN.',
     tags: ['Parcerias', 'Projetos', 'Indústria'],
+  },
+]
+
+const vacancies: Vacancy[] = [
+  {
+    id: 1,
+    title: 'Auxiliar de Preparação de Amostras Minerais',
+    image: '/images/opportunities/imagem-2.avif',
+    objective:
+      'Atuar nas atividades de recebimento, identificação, preparação física e beneficiamento de amostras minerais, prestando suporte às atividades laboratoriais e aos projetos de pesquisa, desenvolvimento e inovação do CT Mineral.',
+    profile:
+      'Candidato com atenção, concentração, responsabilidade, organização e seriedade na execução de atividades operacionais. Deve apresentar disposição para atividades práticas, capacidade de seguir procedimentos técnicos e cuidado com a identificação, integridade e rastreabilidade das amostras.',
+    responsibilities: [
+      'Recebimento, conferência, identificação e catalogação de amostras minerais;',
+      'Registro, pesagem, etiquetagem e organização de amostras;',
+      'Realização de processos de britagem e moagem;',
+      'Homogeneização e quarteamento de amostras;',
+      'Classificação granulométrica por peneiramento;',
+      'Preparação de amostras para ensaios e análises laboratoriais;',
+      'Apoio aos processos de concentração de minérios por via úmida e via seca;',
+      'Operação, limpeza e conservação de equipamentos de preparação de amostras;',
+      'Organização do ambiente de trabalho e controle de materiais;',
+      'Cumprimento dos procedimentos operacionais e das normas de segurança laboratorial.',
+    ],
+    formLink: 'https://forms.gle/t99kFPY5gLvta3xt9',
+  },
+  {
+    id: 2,
+    title: 'Auxiliar de Análises de Minérios',
+    image: '/images/opportunities/imagem-6.avif',
+    objective:
+      'Auxiliar na execução de atividades laboratoriais relacionadas à preparação química de amostras minerais, organização de insumos e apoio aos ensaios analíticos físicos e químicos realizados no CT Mineral.',
+    profile:
+      'Candidato com elevado nível de atenção, concentração, organização, responsabilidade e rigor na execução de procedimentos laboratoriais. Deve demonstrar cuidado no manuseio de amostras, reagentes químicos, vidrarias e equipamentos, além de comprometimento com a qualidade e confiabilidade dos resultados.',
+    responsibilities: [
+      'Pesagem e identificação de amostras e materiais;',
+      'Preenchimento e atualização de planilhas de controle laboratorial;',
+      'Organização, controle e acompanhamento do estoque de reagentes, padrões e insumos;',
+      'Apoio aos processos de fusão e abertura química de amostras;',
+      'Manipulação, limpeza e organização de vidrarias e materiais laboratoriais;',
+      'Apoio na preparação de soluções, padrões e reagentes;',
+      'Manuseio de produtos químicos, observando os procedimentos de segurança;',
+      'Auxílio na execução de ensaios analíticos químicos e físicos;',
+      'Apoio às análises realizadas por técnicas como Fluorescência de Raios X (FRX), Difração de Raios X (DRX) e Espectrometria de Emissão Óptica com Plasma Indutivamente Acoplado (ICP-OES), entre outras;',
+      'Registro e organização de informações e resultados analíticos;',
+      'Limpeza, conservação e organização dos equipamentos e ambientes laboratoriais;',
+      'Cumprimento dos procedimentos operacionais e protocolos de segurança química.',
+    ],
+    formLink: 'https://forms.gle/RGoGMWA6UjcVRDmg8',
+  },
+  {
+    id: 3,
+    title: 'Auxiliar de Processos Metalúrgicos',
+    image: '/images/opportunities/imagem-1.avif',
+    objective:
+      'Atuar no apoio às atividades de desenvolvimento, execução e acompanhamento de processos metalúrgicos e hidrometalúrgicos, envolvendo preparação de amostras, ensaios experimentais, operação de equipamentos e controle de parâmetros de processo.',
+    profile:
+      'Candidato com perfil técnico-operacional, organização, atenção, concentração e responsabilidade. Deve apresentar interesse por processos de transformação e recuperação de metais, facilidade para seguir procedimentos experimentais e capacidade de registrar e acompanhar parâmetros técnicos.',
+    responsibilities: [
+      'Recebimento e manipulação de amostras minerais e materiais em processamento;',
+      'Realização de classificação granulométrica, homogeneização e quarteamento;',
+      'Apoio à preparação de amostras para ensaios metalúrgicos;',
+      'Auxílio na execução de processos químicos e hidrometalúrgicos;',
+      'Preparação e manipulação de soluções e reagentes utilizados nos ensaios;',
+      'Apoio à realização de testes de lixiviação, extração e recuperação de metais;',
+      'Operação e acompanhamento de equipamentos e sistemas utilizados nos processos metalúrgicos;',
+      'Monitoramento e registro de parâmetros operacionais dos ensaios;',
+      'Controle de variáveis experimentais, como temperatura, tempo, concentração, pH e outras condições de processo;',
+      'Organização de planilhas, registros e dados experimentais;',
+      'Apoio à avaliação e acompanhamento dos resultados dos testes;',
+      'Organização, limpeza e conservação dos equipamentos e ambientes de trabalho;',
+      'Cumprimento dos procedimentos técnicos e normas de segurança.',
+    ],
+    formLink: 'https://forms.gle/n7j97Er7dz1WFBe86',
+  },
+  {
+    id: 4,
+    title: 'Auxiliar de Dados, Planejamento e Inteligência de Informações',
+    image: '/images/opportunities/imagem-5.avif',
+    objective:
+      'Atuar na organização, sistematização, análise e visualização de dados e informações institucionais, técnicas, administrativas e operacionais, contribuindo para o planejamento, acompanhamento de projetos, gestão de indicadores e apoio à tomada de decisões do CT Mineral.',
+    profile:
+      'Candidato com raciocínio lógico e analítico, organização, atenção aos detalhes, facilidade com ferramentas digitais e capacidade de transformar dados em informações estruturadas e compreensíveis. Deve apresentar interesse por planejamento, gestão, tecnologia da informação e análise de indicadores.',
+    responsibilities: [
+      'Organizar, consolidar e atualizar bases de dados institucionais e operacionais;',
+      'Elaborar e gerenciar planilhas eletrônicas e bancos de dados;',
+      'Desenvolver painéis de acompanhamento (dashboards) e ferramentas de visualização de informações;',
+      'Construir gráficos, tabelas e relatórios gerenciais;',
+      'Criar e acompanhar indicadores de desempenho (KPIs);',
+      'Monitorar metas, cronogramas, entregas e resultados de projetos;',
+      'Apoiar o planejamento e o acompanhamento das atividades dos setores do CT Mineral;',
+      'Sistematizar informações sobre projetos, contratos, serviços, equipamentos e atividades institucionais;',
+      'Desenvolver ferramentas para acompanhamento de demandas, processos e produtividade;',
+      'Realizar levantamento, organização e tratamento de dados;',
+      'Apoiar a elaboração de relatórios técnicos, gerenciais e institucionais;',
+      'Auxiliar na construção de apresentações e materiais para reuniões e prestação de contas;',
+      'Contribuir para a melhoria dos fluxos de informação e dos processos de gestão;',
+      'Apoiar a implantação e utilização de ferramentas digitais de monitoramento e gestão.',
+    ],
+    formLink: 'https://forms.gle/wMQ2hw533CwuB73t8',
+  },
+  {
+    id: 5,
+    title: 'Auxiliar de Tecnologia da Informação (TI)',
+    image: '/images/opportunities/imagem-4.avif',
+    objective:
+      'Prestar suporte técnico aos usuários e à infraestrutura de tecnologia da informação do CT Mineral, auxiliando na manutenção de computadores, equipamentos, redes e sistemas, além do atendimento e acompanhamento de chamados técnicos.',
+    profile:
+      'Candidato com interesse e conhecimentos em tecnologia da informação, raciocínio lógico, capacidade de resolução de problemas, organização, atenção e boa comunicação. Deve apresentar iniciativa, disposição para atendimento aos usuários e facilidade para identificar e solucionar problemas técnicos.',
+    responsibilities: [
+      'Atendimento e suporte técnico aos usuários, presencialmente e por meio de chamados;',
+      'Instalação, configuração e manutenção de computadores e notebooks;',
+      'Instalação e atualização de sistemas operacionais e softwares;',
+      'Diagnóstico e resolução de problemas de hardware e software;',
+      'Manutenção preventiva e corretiva de equipamentos de informática;',
+      'Apoio à instalação, configuração e manutenção de impressoras e periféricos;',
+      'Suporte à infraestrutura de redes de computadores e conectividade;',
+      'Apoio à organização, identificação e manutenção da rede lógica e cabeamento estruturado;',
+      'Configuração e acompanhamento de equipamentos de rede, como roteadores, switches e pontos de acesso;',
+      'Verificação e manutenção de nobreaks e equipamentos de proteção elétrica relacionados à infraestrutura de TI;',
+      'Apoio à configuração de sistemas de videoconferência e equipamentos multimídia;',
+      'Controle e inventário dos equipamentos de tecnologia da informação;',
+      'Registro, acompanhamento e atualização de chamados técnicos;',
+      'Apoio à implantação de melhorias na infraestrutura de TI;',
+      'Orientação aos usuários quanto ao uso adequado dos recursos tecnológicos;',
+      'Apoio às rotinas de backup, segurança da informação e organização dos recursos computacionais.',
+    ],
+    formLink: 'https://forms.gle/jZwkwtdPtregtMmn8',
+  },
+  {
+    id: 6,
+    title: 'Auxiliar de Comunicação Institucional e Multimídia',
+    image: '/images/opportunities/imagem-3.avif',
+    objective:
+      'Atuar no apoio às atividades de comunicação institucional, produção de conteúdo, design, divulgação científica e tecnológica, relacionamento com o público e organização de eventos e atividades institucionais do Polo de Inovação e do CT Mineral.',
+    profile:
+      'Candidato criativo, comunicativo, organizado e proativo, com facilidade para produção de conteúdo, comunicação visual e relacionamento interpessoal. Deve apresentar boa capacidade de escrita, desenvoltura para interação com diferentes públicos e interesse em divulgar atividades de pesquisa, inovação, tecnologia e desenvolvimento institucional.',
+    responsibilities: [
+      'Produção de conteúdos para divulgação das atividades, projetos e serviços do CT Mineral;',
+      'Criação e desenvolvimento de peças gráficas, materiais institucionais e apresentações;',
+      'Desenvolvimento e manutenção de identidade visual de projetos, campanhas e eventos;',
+      'Produção, edição e tratamento de fotografias e vídeos;',
+      'Criação de conteúdos audiovisuais para redes sociais e plataformas digitais;',
+      'Planejamento, organização e atualização do calendário de publicações;',
+      'Gestão e apoio à alimentação dos canais institucionais de comunicação e redes sociais;',
+      'Elaboração de textos, notícias, chamadas, informativos e materiais de divulgação;',
+      'Apoio à divulgação científica e tecnológica, traduzindo informações técnicas para linguagem acessível;',
+      'Registro fotográfico e audiovisual de reuniões, visitas técnicas, eventos e atividades de campo;',
+      'Recepção e orientação de visitantes, representantes de instituições, empresas e parceiros;',
+      'Apoio à organização de agendas, reuniões, visitas institucionais e eventos;',
+      'Desenvolvimento de materiais de apresentação institucional e divulgação de resultados;',
+      'Apoio à organização de campanhas, ações de relacionamento e atividades de comunicação interna;',
+      'Organização e atualização do banco de imagens, vídeos e materiais institucionais.',
+    ],
+    formLink: 'https://forms.gle/4XvwWMp8AhNF5G67A',
   },
 ]
 </script>
@@ -74,6 +240,95 @@ const profiles = [
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="vacancies-section" aria-labelledby="vacancies-heading">
+      <div class="page-container">
+        <div class="section-heading">
+          <span class="section-tag">Oportunidades abertas</span>
+          <h2 id="vacancies-heading">Vagas para fazer parte do CT Mineral</h2>
+          <p>
+            As condições abaixo são aplicáveis a todos os perfis profissionais deste processo
+            seletivo.
+          </p>
+        </div>
+
+        <div class="vacancy-conditions">
+          <h3>Condições gerais das vagas</h3>
+          <ul>
+            <li>
+              <strong>Vínculo obrigatório:</strong> ser estudante regularmente matriculado em
+              qualquer instituição de ensino, pública ou privada.
+            </li>
+            <li><strong>Carga horária:</strong> 20 horas semanais.</li>
+            <li>
+              <strong>Jornada diária:</strong> 4 horas por dia, de segunda a sexta-feira.
+            </li>
+            <li><strong>Valor da bolsa:</strong> R$ 1.400,00 mensais.</li>
+            <li>
+              <strong>Disponibilidade:</strong> cumprir a jornada estabelecida e as atividades
+              relacionadas ao perfil da vaga.
+            </li>
+            <li>
+              <strong>Local de atuação:</strong> Polo de Inovação do IFRN – CT Mineral, em Currais
+              Novos/RN, podendo haver atividades externas, visitas técnicas e atividades de campo
+              conforme as necessidades da função.
+            </li>
+          </ul>
+          <p>
+            A participação no processo seletivo está condicionada à comprovação de vínculo estudantil
+            ativo em instituição de ensino, independentemente de ser o IFRN ou outra instituição.
+          </p>
+        </div>
+
+        <div v-if="vacancies.length" class="vacancies-list">
+          <article v-for="vacancy in vacancies" :key="vacancy.id" class="vacancy-card">
+            <img
+              class="vacancy-image"
+              :src="vacancy.image"
+              :alt="`Ilustração da vaga: ${vacancy.title}`"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="vacancy-content">
+              <h3>{{ vacancy.title }}</h3>
+              <div v-if="vacancy.objective" class="vacancy-detail">
+                <h4>Objetivo da função</h4>
+                <p>{{ vacancy.objective }}</p>
+              </div>
+              <div v-if="vacancy.profile" class="vacancy-detail">
+                <h4>Perfil desejado</h4>
+                <p>{{ vacancy.profile }}</p>
+              </div>
+              <div v-if="vacancy.responsibilities?.length" class="vacancy-detail">
+                <h4>Principais atribuições</h4>
+                <ul>
+                  <li
+                    v-for="(responsibility, index) in vacancy.responsibilities"
+                    :key="`${vacancy.id}-${index}`"
+                  >
+                    {{ responsibility }}
+                  </li>
+                </ul>
+              </div>
+              <p v-if="vacancy.requirements">{{ vacancy.requirements }}</p>
+              <a
+                v-if="vacancy.formLink"
+                :href="vacancy.formLink"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Inscreva-se
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p v-else class="vacancies-empty">
+          No momento, não há vagas abertas. Novas oportunidades serão divulgadas nesta página.
+        </p>
       </div>
     </section>
 
@@ -342,6 +597,151 @@ const profiles = [
   text-transform: uppercase;
 }
 
+.vacancies-section {
+  padding: 92px 0;
+  background: var(--surface);
+}
+
+.vacancies-section .section-heading {
+  margin-bottom: 36px;
+}
+
+.vacancy-conditions {
+  margin-bottom: 32px;
+  padding: 28px 32px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--green);
+  border-radius: 7px;
+  background: #ffffff;
+}
+
+.vacancy-conditions h3 {
+  margin: 0 0 18px;
+  font-size: 1.1rem;
+}
+
+.vacancy-conditions ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding-left: 22px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.vacancy-conditions strong {
+  color: var(--ink);
+}
+
+.vacancy-conditions p {
+  margin: 20px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--green);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.65;
+}
+
+.vacancies-list {
+  display: grid;
+  gap: 20px;
+}
+
+.vacancy-card {
+  display: grid;
+  overflow: hidden;
+  grid-template-columns: minmax(250px, 0.72fr) 1.28fr;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(25, 64, 57, 0.06);
+}
+
+.vacancy-image {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  object-fit: cover;
+  background: var(--green-soft);
+}
+
+.vacancy-content {
+  display: flex;
+  padding: 32px 34px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.vacancy-content h3 {
+  margin: 0 0 20px;
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
+.vacancy-detail + .vacancy-detail {
+  margin-top: 20px;
+}
+
+.vacancy-detail h4 {
+  margin: 0 0 7px;
+  color: var(--green);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.vacancy-content p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.78;
+  white-space: pre-line;
+}
+
+.vacancy-detail ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.vacancy-content a {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 24px;
+  padding: 11px 16px;
+  border-radius: 5px;
+  background: var(--green);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.vacancy-content a:hover {
+  background: var(--green-hover);
+}
+
+.vacancies-empty {
+  margin: 0;
+  padding: 24px;
+  border: 1px dashed var(--line);
+  border-radius: 7px;
+  background: #ffffff;
+  color: var(--muted);
+  line-height: 1.7;
+  text-align: center;
+}
+
 .registration-section {
   padding: 92px 0;
   border-top: 1px solid var(--line);
@@ -466,8 +866,17 @@ const profiles = [
     grid-template-columns: 1fr;
   }
 
+  .vacancy-card {
+    grid-template-columns: 1fr;
+  }
+
   .profile-card {
     min-height: auto;
+  }
+
+  .vacancy-image {
+    height: 280px;
+    min-height: 0;
   }
 }
 
@@ -489,8 +898,17 @@ const profiles = [
   }
 
   .profiles-section,
+  .vacancies-section,
   .registration-section {
     padding: 68px 0;
+  }
+
+  .vacancy-content {
+    padding: 26px 22px;
+  }
+
+  .vacancy-conditions {
+    padding: 23px 20px;
   }
 
   .cta-content {
@@ -505,7 +923,8 @@ const profiles = [
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cta-content > a {
+  .cta-content > a,
+  .vacancy-content a {
     transition: none;
   }
 }
