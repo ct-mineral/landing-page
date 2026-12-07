@@ -219,6 +219,23 @@ const vacancies: Vacancy[] = [
       </div>
     </section>
 
+    <section class="call-banner" aria-labelledby="call-banner-heading">
+      <div class="page-container call-banner-content">
+        <div>
+          <span class="section-tag">Chamada pública · Fluxo contínuo</span>
+          <h2 id="call-banner-heading">Banco de Pesquisadores para servidores do IFRN</h2>
+          <p>
+            Servidores de todas as áreas e campi podem se credenciar para atuar em projetos de
+            PD&amp;I do Polo de Inovação.
+          </p>
+        </div>
+        <RouterLink to="/oportunidades/credenciamento-pesquisadores">
+          Saiba mais
+          <span aria-hidden="true">→</span>
+        </RouterLink>
+      </div>
+    </section>
+
     <section class="profiles-section">
       <div class="page-container">
         <div class="section-heading">
@@ -261,9 +278,7 @@ const vacancies: Vacancy[] = [
               qualquer instituição de ensino, pública ou privada.
             </li>
             <li><strong>Carga horária:</strong> 20 horas semanais.</li>
-            <li>
-              <strong>Jornada diária:</strong> 4 horas por dia, de segunda a sexta-feira.
-            </li>
+            <li><strong>Jornada diária:</strong> 4 horas por dia, de segunda a sexta-feira.</li>
             <li><strong>Valor da bolsa:</strong> R$ 1.400,00 mensais.</li>
             <li>
               <strong>Disponibilidade:</strong> cumprir a jornada estabelecida e as atividades
@@ -276,8 +291,9 @@ const vacancies: Vacancy[] = [
             </li>
           </ul>
           <p>
-            A participação no processo seletivo está condicionada à comprovação de vínculo estudantil
-            ativo em instituição de ensino, independentemente de ser o IFRN ou outra instituição.
+            A participação no processo seletivo está condicionada à comprovação de vínculo
+            estudantil ativo em instituição de ensino, independentemente de ser o IFRN ou outra
+            instituição.
           </p>
         </div>
 
@@ -501,6 +517,59 @@ const vacancies: Vacancy[] = [
   letter-spacing: 0.05em;
   text-align: center;
   text-transform: uppercase;
+}
+
+.call-banner {
+  padding: 40px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid rgba(230, 81, 0, 0.15);
+  background: var(--orange-soft);
+}
+
+.call-banner-content {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.call-banner-content > div {
+  max-width: 720px;
+}
+
+.call-banner h2 {
+  margin: 0 0 8px;
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.call-banner p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.call-banner-content > a {
+  display: inline-flex;
+  flex: 0 0 auto;
+  gap: 10px;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 5px;
+  background: var(--orange);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.call-banner-content > a:hover {
+  background: #c74800;
 }
 
 .profiles-section {
@@ -884,6 +953,17 @@ const vacancies: Vacancy[] = [
     width: min(100% - 32px, 1180px);
   }
 
+  .call-banner-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .call-banner-content > a {
+    width: 100%;
+    justify-content: center;
+  }
+
   .opportunities-hero {
     padding: 52px 0;
   }
@@ -923,6 +1003,7 @@ const vacancies: Vacancy[] = [
 
 @media (prefers-reduced-motion: reduce) {
   .cta-content > a,
+  .call-banner-content > a,
   .vacancy-content a {
     transition: none;
   }

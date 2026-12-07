@@ -63,10 +63,15 @@ const router = createRouter({
       component: () => import('@/views/OpportunitiesView/OpportunitiesView.vue'),
     },
     {
+      path: '/oportunidades/credenciamento-pesquisadores',
+      name: 'researcher-registration',
+      component: () => import('@/views/ResearcherRegistrationView/ResearcherRegistrationView.vue'),
+    },
+    {
       path: '/contato',
       name: 'contact',
       component: () => import('@/views/ContatoView/ContatoView.vue'),
-    }
+    },
   ],
 })
 
