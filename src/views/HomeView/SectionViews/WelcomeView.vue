@@ -30,8 +30,7 @@
         </div>
 
         <h1>
-          Sua amostra mineral, transformada em
-          <em>dado técnico validado.</em>
+          Ciência, tecnologia e inovação a serviço do <em>desenvolvimento mineral.</em>
         </h1>
 
         <p class="hero-lead">
@@ -174,7 +173,6 @@
 }
 
 .hero h1 em {
-  display: block;
   color: var(--green);
   font-style: normal;
 }
